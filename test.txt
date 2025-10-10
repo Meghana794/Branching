@@ -1,1 +1,1 @@
-AWS is a cloud computing platform
+AWS and Azure is a cloud computing platform
